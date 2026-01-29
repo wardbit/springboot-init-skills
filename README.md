@@ -14,6 +14,12 @@ This skill provides a comprehensive set of standards and best practices for init
 - **Unified Response & Error Handling**: Standardized `BaseResponse` structure and global exception handling mechanisms.
 - **Code Templates**: Ready-to-copy code snippets for common components in `references/code-templates.md`.
 
+## Installation
+
+```bash
+npx skills add https://github.com/wardbit/springboot-init-skills
+```
+
 ## Usage
 
 1. **Review Specifications**: Read `SKILL.md` to understand the architectural decisions and coding standards.
@@ -37,6 +43,12 @@ This skill provides a comprehensive set of standards and best practices for init
 - **编码规范**：针对每一层提供详细的代码编写规范，确保代码整洁且易于维护。
 - **统一响应与异常处理**：标准化的 `BaseResponse` 响应结构和全局异常处理机制。
 - **代码模板**：在 `references/code-templates.md` 中提供了常用组件的复制代码片段。
+
+## 安装
+
+```bash
+npx skills add https://github.com/wardbit/springboot-init-skills
+```
 
 ## 使用说明
 
